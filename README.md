@@ -59,9 +59,3 @@
 ![n8n](https://img.shields.io/badge/n8n-181717?style=flat-square&logo=n8n&logoColor=white)
 
 ---
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=belgoursoulef&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=belgoursoulef&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=C9D1D9)
-</div>
