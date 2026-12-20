@@ -2,7 +2,7 @@
 
 # Aicha Soulef Belgour
 
-**Telecom & Network Engineering Student · AI/ML Researcher · Security Enthusiast**
+**Telecom & Network Engineering Student, AI/ML Researcher and Security Enthusiast**
 
 *Bridging foundational mathematics with hands-on systems, carrier networks, and empirical AI.*
 
