@@ -4,8 +4,6 @@
 
 **Telecom & Network Engineering Student, AI/ML Researcher and Security Enthusiast**
 
-*Bridging foundational mathematics with hands-on systems, carrier networks, and empirical AI.*
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/belgour-s-917093311/)
 [![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:belgoursoulef@gmail.com)
 [![Root-Me](https://img.shields.io/badge/Root--Me-000000?style=flat-square&logo=hackthebox&logoColor=white)](https://www.root-me.org/BELGOURsoulef?lang=fr#d1d1da31437e06846fbf00e57820df9d)
