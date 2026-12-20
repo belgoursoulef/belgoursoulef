@@ -30,8 +30,6 @@
 
 ### Tech Stack
 
-### Tech Stack
-
 **AI & Machine Learning**
 ![PyTorch](https://img.shields.io/badge/PyTorch-181717?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-181717?style=flat-square&logo=scikitlearn&logoColor=white)
