@@ -14,9 +14,9 @@
 
 ### About
 
-- Studying **Networks & Telecommunications** (BUT R&T) at **IUT de Béthune — Université d'Artois**, with a prior foundation in mathematics, computer science, and AI.
-- **Apprentice (Alternante)** in telecom deployment steering (*pilotage*), working around optical, SDH, and WDM transport infrastructures.
-- Drawn to the intersection of **rigorous theory** (linear algebra, group theory, signal processing) and **systems execution** (hardened VoIP, offensive security, Python prototyping).
+- Studying **Networks & Telecommunications** Université d'Artois**, with a prior foundation in mathematics, computer science, and AI.
+- Network Engineer at Orange, supervising and monitoring the deployment of collection and transmission infrastructures on a Work-study program
+- Drawn to the intersection of **rigorous theory** and **systems execution**.
 - Currently working toward a career in **AI Research / Machine Learning Engineering**.
 
 ---
@@ -25,19 +25,6 @@
 
 - **Empirical LLM Study** — *Same Mistakes, Different Sizes? An Exploratory Study of Semantic Failure Patterns in Small vs. Large Models on Undergraduate Mathematics.* Preparing an embargoed preregistration plan and pre-data analysis.
 - **Spiking Neural Circuits × Agents** — Experimenting with Python & FastAPI prototypes inspired by biological neural circuits to modulate LLM agent decisions.
-- **Mathematics for Machine Learning** — Independent deep dive into linear algebra, analytic geometry, and matrix decompositions.
-- **Offensive Security & CTFs** — Practicing cryptography, steganography, and reverse engineering on Root-Me (63 challenges solved in a single day).
-
----
-
-### Highlighted Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **Hardened Multi-Site VoIP Lab** | Configured Asterisk with TLS signaling, SRTP voice encryption, CallerID anti-spoofing, and Fail2ban protection. | `Asterisk` `Linphone` `TLS/SRTP` `Linux` |
-| **Client-Server Document Search** | PEP 8-compliant keyword search engine supporting `.txt`, HTML, PDF, and `.xlsx` indexing over sockets. | `Python` `PostgreSQL` `Sockets` |
-| **Root-Me Steganography Write-Up** | Breakdown of Plainsight n-gram decoding paired with PowerShell Base64 deobfuscation analysis. | `Python` `PowerShell` `Crypto` |
-| **Interactive IP Routing Workshop** | Designed *"Le Trajet de la Donnée"*, a hands-on Next Hop packet forwarding activity for Fête de la Science. | `Networking` `QR` `Web` |
 
 ---
 
