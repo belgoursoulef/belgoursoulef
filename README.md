@@ -14,7 +14,7 @@
 
 ### About
 
-- Studying **Networks & Telecommunications** Université d'Artois, with a prior foundation in mathematics, computer science, and AI.
+- Studying **Networks & Telecommunications** at Université d'Artois, with a prior foundation in mathematics, computer science, and AI.
 - Network Engineer at Orange, supervising and monitoring the deployment of collection and transmission infrastructures on a Work-study program
 - Drawn to the intersection of **rigorous theory** and **systems execution**.
 - Currently working toward a career in **AI Research / Machine Learning Engineering**.
