@@ -1,6 +1,6 @@
 <div align="center">
 
-# Aicha Soulef Belgour
+# Soulef Belgour
 
 **Telecom & Network Engineering Student, AI/ML Researcher and Security Enthusiast**
 
